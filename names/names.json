@@ -1,0 +1,2467 @@
+[
+ {
+  "no": 1,
+  "name": "浮玉",
+  "pinyin": "fú yù",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.17",
+    "volume": "南山经",
+    "section": "南次二经",
+    "quote": "曰浮玉之山，北望具区，东望诸",
+    "translation": "北面能看到太湖，东面能看到诸"
+   }
+  ],
+  "description": "浮玉之山在南次二经，北望具区（今太湖），东望诸毗（一说山名，一说水名）；山中有似虎牛尾、会吃人的彘，苕水出于其阴北流注于具区。",
+  "imagery": "玉而能浮，轻盈清透，有临湖望水的开阔感，适合温润有远眺气质的人。",
+  "article_text": "浮玉。浮玉之山，北望具区，东望诸毗。两个字，一座仙山。比“玉山”多一层漂浮感，不笨重。",
+  "corrections": [
+   "“一座仙山”属文学化说法 → 原文仅记其为南次二经的一座山，山中有食人的彘，并无仙山之意"
+  ],
+  "notes": "北望具区、东望诸毗与原文一致（诸毗字形在原文为生僻合字，注释称一说山名一说水名）。"
+ },
+ {
+  "no": 2,
+  "name": "琢光",
+  "pinyin": "zhuó guāng",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "全书检索不到“琢光之山”或“琢光”；文章所称“山上多树木，郁郁葱葱”无对应原文。",
+  "imagery": "（原文无此名，仅可作为自造意象使用：经雕琢而生光。）",
+  "article_text": "琢光。琢光之山，山上多树木，郁郁葱葱。光是被雕琢出来的，不是天生的。适合做内容的人。",
+  "corrections": [
+   "“琢光之山，山上多树木，郁郁葱葱” → 山海经中并无琢光山，属凭空编造"
+  ],
+  "notes": "可能是受“尧光之山”（南次二经，其阳多玉，其阴多金）字形影响而误造。"
+ },
+ {
+  "no": 3,
+  "name": "招摇",
+  "pinyin": "zhāo yáo",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.1",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "曰招摇之山，临于西海之上，多桂，多金玉。",
+    "translation": "它紧靠西海，山上长有许多桂树，还有许多金和玉。"
+   }
+  ],
+  "description": "招摇之山为南山经（鹊山山系）首座山，临于西海之上，多桂，多金玉，产祝余、迷榖、狌狌。",
+  "imagery": "山名自带轻扬之态，与“招摇过市”无关，低调使用反成反差。",
+  "article_text": "招摇。招摇之山，临于西海之上，多桂，多金玉。不是“招摇过市”那个招摇，是山名。做网名反而有一种反差的安静。",
+  "corrections": [],
+  "notes": "另见大荒东经“有招摇山，融水出焉”（14.20），为同名另一山。"
+ },
+ {
+  "no": 4,
+  "name": "朝瑶",
+  "pinyin": "zhāo yáo",
+  "category": "山与玉",
+  "type": "其他",
+  "origin": "article",
+  "verdict": "化用（非原词）",
+  "derived_from": "招摇之山",
+  "sources": [
+   {
+    "id": "1.1",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "曰招摇之山，临于西海之上，多桂，多金玉。",
+    "translation": "它紧靠西海，山上长有许多桂树，还有许多金和玉。"
+   }
+  ],
+  "description": "“朝瑶”不是山海经中的词；招摇山只言“多桂，多金玉”，未提瑶。“瑶”字仅在他处出现（如槐江山“瑶池”等）。",
+  "imagery": "朝+瑶，晨光中的美玉，清冷明亮。",
+  "article_text": "朝瑶。从招摇山偷来的，换了一个字。瑶是美玉。比“朝露”硬，比“朝歌”冷。",
+  "corrections": [
+   "“从招摇山偷来的，换了一个字” → 招摇与朝瑶仅同音（zhāo yáo），并非山海经词汇；招摇山所产为桂与金玉，没有“瑶”，朝瑶是谐音自造词"
+  ],
+  "notes": "verdict 取“不见于山海经”，仅谐音化用招摇，故 derived_from 填招摇之山并附招摇山出处。"
+ },
+ {
+  "no": 5,
+  "name": "若木",
+  "pinyin": "ruò mù",
+  "category": "山与玉",
+  "type": "木",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "17.30",
+    "volume": "大荒北经",
+    "section": null,
+    "quote": "上有赤树，青叶赤华，名曰若木。",
+    "translation": "山上生长着一种红色树，它的叶子是青色的，花朵是红色的，名叫若木。"
+   },
+   {
+    "id": "18.9",
+    "volume": "海内经",
+    "section": null,
+    "quote": "有木名曰若木，若水出焉。",
+    "translation": "生长着一种树名叫若木，若水发源于此。"
+   }
+  ],
+  "description": "若木见于大荒北经，生于衡石山、九阴山、泂野之山之上，赤树青叶赤华；海内经又记其在南海之外黑水青水之间，若水出焉。",
+  "imagery": "赤华青叶，黄昏般的色彩，神树意象，适合沉静而有故事感的人。",
+  "article_text": "若木。青叶赤华，名曰若木。太阳落下的地方的那棵树。自带黄昏滤镜。",
+  "corrections": [
+   "“太阳落下的地方的那棵树” → 以上两处原文均未说若木在日落处，也未提太阳；大荒北经说在衡石山等山上，海内经说在南海之外黑水青水之间。日落之说出自后世注解/其他古籍，不在这两条原文中"
+  ],
+  "notes": "西次三经槐江山（2.45）另有“榣木之有若”，指榣木上的若木。"
+ },
+ {
+  "no": 6,
+  "name": "鹿南",
+  "pinyin": "lù nán",
+  "category": "山与玉",
+  "type": "水",
+  "origin": "article",
+  "verdict": "化用（非原词）",
+  "derived_from": "鹿水",
+  "sources": [
+   {
+    "id": "1.25",
+    "volume": "南山经",
+    "section": "南次二经",
+    "quote": "鹿水出焉，而南流注于滂水。",
+    "translation": "鹿水发源于此，向南流入滂水。"
+   }
+  ],
+  "description": "原文为南次二经区吴之山“鹿水出焉，而南流注于滂水”，鹿水是河名；“鹿南”是把“鹿水”与“南流”拼出的新词。",
+  "imagery": "鹿水向南，清净而有方向感。",
+  "article_text": "鹿南。鹿水出焉，而南流注于滂水。两个字，一条河的走向。画面干净，不吵。",
+  "corrections": [
+   "“鹿南”并非原词，是“鹿水”与“南流”各取一字拼成 → 原文只有鹿水（出区吴之山，南流注于滂水），应写作“鹿水”"
+  ],
+  "notes": "verdict 按规范取“有误已修正”；实质为拼合化用词。另有鹿吴之山（1.26）也是南流注于滂水（泽更水），易混。"
+ },
+ {
+  "no": 7,
+  "name": "天虞",
+  "pinyin": "tiān yú",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.29",
+    "volume": "南山经",
+    "section": "南次三经",
+    "quote": "曰天虞之山，其下多水，不可以上。",
+    "translation": "山下多水，人无法登上去。"
+   }
+  ],
+  "description": "天虞之山为南次三经首山，山下多水，不可登上。“险峻”并非原文，是因水多而无法上去。",
+  "imagery": "内敛而有劲，不可轻易登临。",
+  "article_text": "天虞。天虞之山，其下多水，不可以上。险峻到爬不上去的山。适合性格内敛但有劲的人。",
+  "corrections": [
+   "“险峻到爬不上去” → 原文只说“其下多水，不可以上”，是因山下水多而不可上，未言险峻"
+  ],
+  "notes": "大荒西经另有“有人反臂，名曰天虞”（16.29），为人物，同名异物。"
+ },
+ {
+  "no": 8,
+  "name": "尧光",
+  "pinyin": "yáo guāng",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.13",
+    "volume": "南山经",
+    "section": "南次二经",
+    "quote": "曰尧光之山，其阳多玉，其阴多金。",
+    "translation": "山的南面有很多玉，山的北面有很多黄金。"
+   }
+  ],
+  "description": "尧光之山在南次二经，其阳（南）多玉，其阴（北）多金；山中有猾褢，见则县有大繇。",
+  "imagery": "玉与金交映，日照山岭的厚重光泽。",
+  "article_text": "尧光。尧光之山，南坡遍玉，北坡产金。日照金山的厚重感，不张扬。",
+  "corrections": [
+   "“南坡遍玉” → 原文为“其阳多玉”，是多玉而非遍玉；“北坡产金”应为“其阴多金”；“日照金山”为作者想象，原文无"
+  ],
+  "notes": "山中有猾褢，状如人而彘鬣，见则县有大繇（劳役之灾），取名时可知晓。"
+ },
+ {
+  "no": 9,
+  "name": "独苏",
+  "pinyin": "dú sū",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.24",
+    "volume": "中山经",
+    "section": "中次二经",
+    "quote": "曰独苏之山，无草木而多水。",
+    "translation": "名叫独苏山。山中不长草木，有很多水。"
+   }
+  ],
+  "description": "独苏之山在中次二经，无草木而多水。",
+  "imagery": "荒而有水，孤峭中见生机。",
+  "article_text": "独苏。独苏山，无草木而多水。光秃秃的山，水源却丰富。独立，但有生机。",
+  "corrections": [],
+  "notes": "文章“独苏山”“水源丰富”为对“独苏之山”“多水”的轻微转述，不影响事实。"
+ },
+ {
+  "no": 10,
+  "name": "婴垣",
+  "pinyin": "yīng yuán",
+  "category": "山与玉",
+  "type": "玉石矿物",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.10",
+    "volume": "西山经",
+    "section": "西山一经",
+    "quote": "其阳多婴垣之玉。",
+    "translation": "山的南面有许多婴垣玉。"
+   }
+  ],
+  "description": "婴垣之玉出自西山一经羭次之山之阳（南面），原文仅记“多婴垣之玉”，未描述质地与色泽。",
+  "imagery": "玉名带“垣”字，有城垣围护之稳，温润而踏实。",
+  "article_text": "婴垣。婴垣之玉，质地细腻，色泽温润。温润但带一层城墙的稳。",
+  "corrections": [
+   "“质地细腻，色泽温润” → 原文无此描写，仅说羭次之山其阳多婴垣之玉；婴垣是玉名，不是山名"
+  ],
+  "notes": "羭次山之阴多赤铜。"
+ },
+ {
+  "no": 11,
+  "name": "崦嵫",
+  "pinyin": "yān zī",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.80",
+    "volume": "西山经",
+    "section": "西次四经",
+    "quote": "曰崦嵫之山，其上多丹木，其叶如穀，其实大如瓜，赤符而黑理，食之已瘅，可以御火。其阳多龟，其阴多玉。",
+    "translation": "名叫崦嵫山，山上长着很多丹树，它的叶子像构树叶，结出的果实如瓜一般大，长着红色的花萼、黑色的纹理，吃了它可以治疗黄疸病，还可以用它来防火。山的南面有很多龟，北面有很多玉石。"
+   }
+  ],
+  "description": "西经最西的山，山上多丹木，山南多龟、山北多玉，苕水西流入海；其间还有名孰湖的怪兽。",
+  "imagery": "古人以崦嵫喻日落之处，名字自带暮色与天边的苍茫，适合做隐于西境的山门、暮年剑客或黄昏意象的网名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 12,
+  "name": "丹穴",
+  "pinyin": "dān xué",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.31",
+    "volume": "南山经",
+    "section": "南次三经",
+    "quote": "曰丹穴之山，其上多金玉。丹水出焉，而南流注于渤海。",
+    "translation": "有座丹穴山，山上有很多金和玉。丹水发源于此山，向南流入南海。"
+   }
+  ],
+  "description": "南次三经中的山，山上多金玉，丹水自此流出，凤皇出自此山。",
+  "imagery": "丹红之穴，既有火色又有栖凤的祥瑞，适合做门派、洞府或带火属性的人物名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 13,
+  "name": "峚山",
+  "pinyin": "mì shān",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.42",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "曰峚山，其上多丹木，员叶而赤茎，黄华而赤实，其味如饴，食之不饥。",
+    "translation": "名叫峚山，山上生长着许多丹木，长着圆圆的叶子、红色的茎干，开黄色的花朵，结红色的果实，果实的味道如糖浆一样甜，吃了它就不会感觉到饥饿。"
+   }
+  ],
+  "description": "西次二经所载产玉之山，多丹木，丹水出焉，有玉膏，黄帝取其玉荣投于钟山之阳。",
+  "imagery": "峚字罕见而字形如山覆云，冷僻中带着玉的温润，适合做玉脉圣山或隐世仙府之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 14,
+  "name": "玉膏",
+  "pinyin": "yù gāo",
+  "category": "山与玉",
+  "type": "玉石矿物",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.42",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "是有玉膏，其原沸沸汤汤，黄帝是食是飨。",
+    "translation": "还有玉膏，玉膏涌出的地方一片沸腾，黄帝就曾以这种玉膏为食，还用它来招待宾客。"
+   }
+  ],
+  "description": "峚山丹水中涌出的玉膏，其源沸沸汤汤，黄帝取以为食，又以之灌丹木。",
+  "imagery": "玉如凝脂、泉如沸涌，是灵泉、仙酿或药引的绝佳名字，也可作温润少女的昵称。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 15,
+  "name": "堂庭",
+  "pinyin": "táng tíng",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.2",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "曰堂庭之山，多棪木，多白猿，多水玉，多黄金。",
+    "translation": "名叫堂庭山，山中生长着很多棪木，生活着很多白猿，还有很多水晶和黄金。"
+   }
+  ],
+  "description": "南山经中的山，山中多棪木、白猿、水玉与黄金。",
+  "imagery": "堂庭二字如庭前花影，雅正舒缓，适合做庭院、书斋或古风小说中的世家名号。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 16,
+  "name": "空桑",
+  "pinyin": "kōng sāng",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "4.14",
+    "volume": "东山经",
+    "section": "东次二经",
+    "quote": "东次二经之首，曰空桑之山，北临食水",
+    "translation": "东次二经中的第一座山，名叫空桑山，此山北面临近食水"
+   }
+  ],
+  "description": "东次二经的首座山，北临食水，东望沮吴，南望沙陵，西望湣泽。",
+  "imagery": "空桑二字清寂空灵，像一棵无人认领的桑树立在水边。适合隐居高人、失落古国的遗民，或一座临水的孤城。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 17,
+  "name": "姑射",
+  "pinyin": "gū yè",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "4.23",
+    "volume": "东山经",
+    "section": "东次二经",
+    "quote": "曰姑射之山，无草木，多水",
+    "translation": "名叫姑射山，山中不长草木，有很多水"
+   }
+  ],
+  "description": "东次二经中的一座山，山中无草木而多水；其后另有北姑射之山、南姑射之山。",
+  "imagery": "姑射音韵飘逸，一山无草木而多水，干净得近乎仙气。适合清冷出尘的角色或一座空灵的山门。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "另见4.24北姑射之山、4.25南姑射之山；读音常作 gū yè。"
+ },
+ {
+  "no": 18,
+  "name": "青要",
+  "pinyin": "qīng yāo",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.28",
+    "volume": "中山经",
+    "section": "中次三经",
+    "quote": "曰青要之山，实惟帝之密都",
+    "translation": "名叫青要山，这里其实是黄帝的秘密行宫"
+   }
+  ],
+  "description": "中次三经中的一座山，原文称其为帝之密都，对女子最为适宜，有神武罗掌管。",
+  "imagery": "青要二字纤细柔美，又带着帝王密都的隐秘感。适合女主、神女，或一座隐于山间的行宫。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "武罗司之，状人面而豹文、小要而白齿。"
+ },
+ {
+  "no": 19,
+  "name": "瑶碧",
+  "pinyin": "yáo bì",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.153",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "曰瑶碧之山，其木多梓、枏",
+    "translation": "名叫瑶碧山，山中的树木多为梓树和楠木"
+   }
+  ],
+  "description": "中次十一经中的一座山，山中多梓和楠木，另有鸩鸟栖居。",
+  "imagery": "瑶为美玉，碧为青绿，两字相叠如碧玉生光，温润清雅。适合温婉聪慧的角色名或玉石茶室之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "瑶、碧亦是原文屡见的玉石名（如4.12竹山多瑶碧）。"
+ },
+ {
+  "no": 20,
+  "name": "休与",
+  "pinyin": "xiū yǔ",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.74",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "曰休与之山。其上有石焉，名曰帝台之棋",
+    "translation": "名叫休与山。山上有一种石子，名叫帝台的棋子"
+   }
+  ],
+  "description": "中次七经苦山山系的首座山，山上有名为帝台之棋的五色石子。",
+  "imagery": "休与读来舒缓安稳，又连着帝台棋石的神话。适合淡泊平和的人设，或一处能让人歇脚的山居。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "帝台之棋：五色而文，状如鹑卵。"
+ },
+ {
+  "no": 21,
+  "name": "大言",
+  "pinyin": "dà yán",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "14.3",
+    "volume": "大荒东经",
+    "section": null,
+    "quote": "有山名曰大言，日月所出。",
+    "translation": "有座山名叫大言，此山是太阳和月亮升起的地方。"
+   }
+  ],
+  "description": "大荒东经中的山名，是日月升起之处。",
+  "imagery": "大言如不言之言，山高天阔，适合沉静而有胸襟的人物，或作笔名、山门名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "大荒东经另有合虚、明星等多座日月所出之山。"
+ },
+ {
+  "no": 22,
+  "name": "合虚",
+  "pinyin": "hé xū",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "14.8",
+    "volume": "大荒东经",
+    "section": null,
+    "quote": "有山名曰合虚，日月所出。",
+    "translation": "有座山，名叫合虚，这是太阳和月亮升起的地方。"
+   }
+  ],
+  "description": "大荒东经中的山名，日月由此升起。",
+  "imagery": "合于虚空，天地相接处的一点清明，适合淡泊出尘的角色或隐居之所。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 23,
+  "name": "丰沮玉门",
+  "pinyin": "fēng jù yù mén",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.15",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "有山名曰丰沮玉门，日月所入。",
+    "translation": "有座山，名叫丰沮玉门，这是日月降落后进入的地方。"
+   }
+  ],
+  "description": "大荒西经中的山名，是日月落入之处。",
+  "imagery": "玉门如日落之关，苍茫瑰丽，宜作西行之地、关隘或剑派名；简称丰沮或玉门亦有味。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "沮读音参考通行注音 jù；原文条目未单独注音。"
+ },
+ {
+  "no": 24,
+  "name": "鞠陵于天",
+  "pinyin": "jū líng yú tiān",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "14.18",
+    "volume": "大荒东经",
+    "section": null,
+    "quote": "有山名曰鞠陵于天、东极、离瞀，日月所出。",
+    "translation": "有三座山，分别名叫鞠陵于天、东极、离瞀，这三座山是太阳和月亮升起的地方。"
+   }
+  ],
+  "description": "大荒东经中三座日月所出之山之一，与东极、离瞀并列。",
+  "imagery": "山陵直入于天，名字自带仰望之势，适合高远壮阔的地名或笔名，亦可简取“鞠陵”。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "同条另有东极、离瞀二山，并记有折丹神处东极掌风之出入。"
+ },
+ {
+  "no": 25,
+  "name": "融天",
+  "pinyin": "róng tiān",
+  "category": "山与玉",
+  "type": "山",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "15.15",
+    "volume": "大荒南经",
+    "section": null,
+    "quote": "有山名曰融天，海水南入焉。",
+    "translation": "有一座山，名叫融天，海水从它的南边流入。"
+   }
+  ],
+  "description": "大荒南经中的山名，海水自南边流入。",
+  "imagery": "融于天际，水天一色，适合温柔辽阔的名字。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 26,
+  "name": "祝余",
+  "pinyin": "zhù yú",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.1",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "有草焉，其状如韭而青华，其名曰祝余，食之不饥。",
+    "translation": "山中有一种草，形状像韭菜，开青色的花，名字叫祝余，人吃了它，就不会感到饥饿。"
+   }
+  ],
+  "description": "招摇山上的一种草，形状像韭菜，开青花，吃了不会饥饿。",
+  "imagery": "取“祝愿有余”之意，丰足安稳，适合温厚知足的人设。",
+  "article_text": "祝余。招摇山上的仙草，状如韭而青华，食之不饥。两个字，祝愿有余。寓意好到不像真的，但出处是真的。",
+  "corrections": [
+   "原文只称“有草焉”，并无“仙草”之说，“仙草”为文章的修饰。"
+  ],
+  "notes": "注释：一说指山韭菜，一说指天门冬。“祝愿有余”为文章的字面联想，非原文含义。"
+ },
+ {
+  "no": 27,
+  "name": "帝休",
+  "pinyin": "dì xiū",
+  "category": "草与木",
+  "type": "木",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.82",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其上有木焉，其名曰帝休，叶状如杨，其枝五衢，黄华黑实，服者不怒。",
+    "translation": "山上长着一种树，名叫帝休，叶子形状与杨树叶相似，树枝交错伸展，开黄色的花，结黑色的果实，吃了它的果实就不会发怒。"
+   }
+  ],
+  "description": "少室山上的树，叶像杨叶，枝条交错分叉，开黄花结黑果，服食者不发怒。",
+  "imagery": "名字有“帝王歇息”之感，静气平和，适合沉稳淡定、不动肝火的人设。",
+  "article_text": "帝休。少室山上的树，又名“不愁木”，服者不怒。吃了就不发愁。当代人最需要的上古配方。",
+  "corrections": [
+   "“又名不愁木”为编造的别称，《山海经》中无此名 → 原文只有“帝休”。",
+   "“服者不怒”被解释为“不发愁” → 原文是“不怒”（不发怒），并非不发愁。"
+  ],
+  "notes": "少室山在今河南登封市西北，属中岳嵩山。“服”在此指服食（译文作“吃了它的果实”）。"
+ },
+ {
+  "no": 28,
+  "name": "嘉荣",
+  "pinyin": "jiā róng",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.81",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其上有草焉，生而秀，其高丈余，赤叶赤华，华而不实，其名曰嘉荣，服之者不霆。",
+    "translation": "山上长着一种草，刚长出来就吐穗开花，它高达一丈多，长着红色的叶子，开红色的花，不结果实，这种草名叫嘉荣，人吃了它就不怕雷霆。"
+   }
+  ],
+  "description": "半石山上的草，高一丈多，红叶红花，开花不结果，服食者不怕雷霆。",
+  "imagery": "嘉者美，荣者盛，名字端正体面，适合稳重大方的人设。",
+  "article_text": "嘉荣。赤叶赤华，服之者不霆。吃了不怕打雷。名字端正得像族谱里的字。",
+  "corrections": [
+   "文章未交代所在山 → 首见于中次七经半石之山。",
+   "原文“不霆”，注释称“不”后应有“畏”，应作“不畏霆”；文章“不怕打雷”的理解正确。"
+  ],
+  "notes": "另见蛇山(5.123)、葛山(5.132)、杳山(5.191)的草类记载。注：真陵山(5.205)作“荣草”，是另一名。"
+ },
+ {
+  "no": 29,
+  "name": "杜衡",
+  "pinyin": "dù héng",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.15",
+    "volume": "西山经",
+    "section": "西山一经",
+    "quote": "有草焉，其状如葵，其臭如靡芜，名曰杜衡，可以走马，食之已瘿。",
+    "translation": "山里长着一种草，形状像葵，散发出的气味与靡芜相似，叫作杜衡，骑马的人佩戴上它，可以使马跑得快，吃了它的肉可治疗脖子上长大瘤子的病。"
+   }
+  ],
+  "description": "天帝山上的草，形状像葵，气味像靡芜，可使马跑得快，吃了能治颈瘤。",
+  "imagery": "杜衡为香草名，清雅有气味，适合内敛而有韧劲的人设。",
+  "article_text": "杜衡。天帝山的草，马吃了能成千里马。给马吃的，给人当网名，有一种低调的野心。",
+  "corrections": [
+   "“马吃了能成千里马”属夸大曲解 → 原文是“可以走马”，注释释为“使马跑得快”，译文为骑马的人佩戴它，可使马跑得快，并无“千里马”“马吃”之说。",
+   "遗漏其形态与另一功效 → 形状如葵，气味如靡芜，食之已瘿。"
+  ],
+  "notes": "注释：杜衡亦作“杜蘅”。山在今陕西境内。"
+ },
+ {
+  "no": 30,
+  "name": "葶薴",
+  "pinyin": "tíng nìng",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.39",
+    "volume": "中山经",
+    "section": "中次四经",
+    "quote": "有草焉，其状如苏而赤华，名曰葶[艹冖心用(上中下)]，可以毒鱼。",
+    "translation": "山中长着一种草，形状像苏，开红色的花，名字叫葶[艹冖心用(上中下)]，这种草能毒死鱼。"
+   }
+  ],
+  "description": "熊耳山中的草，形状像紫苏，开红花，能毒死鱼。",
+  "imagery": "字形冷僻，读来轻柔，适合想低调、不愿被搜到的人设。",
+  "article_text": "葶苧。状如苏而赤华。读起来像“亭宁”，声音好听，字面冷僻。适合不想被搜到的人。",
+  "corrections": [
+   "文章写作“葶苧” → 第二字并非“苧”（zhù，苎麻），原字为生僻字（注释拟音 nìng），常作“薴”，读音应为“tíng nìng”。",
+   "文章略去出处与功效 → 出自中次四经熊耳之山，是一种毒草，“可以毒鱼”，并非单纯好听的草。"
+  ],
+  "notes": "原书该字为生僻异体，数据中以占位符“[艹冖心用(上中下)]”呈现；name 采用常见写法“葶薴”，文章用字“葶苧”。注释：一说可能是醉鱼草。"
+ },
+ {
+  "no": 31,
+  "name": "迷榖",
+  "pinyin": "mí gǔ",
+  "category": "草与木",
+  "type": "木",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.1",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "有木焉，其状如榖而黑理，其华四照，其名曰迷榖，佩之不迷。",
+    "translation": "山中还长有一种树，它的形状像构树，树上有黑色的纹理，开的花能发光，可以照亮四周，它的名字叫迷榖，把它佩戴在身上就不会迷路。"
+   }
+  ],
+  "description": "招摇山上的树，形状像构树，纹理黑色，花光照四方，佩戴可不迷路。",
+  "imagery": "名字指向“不迷失”，适合有定力、清醒认路的人设。",
+  "article_text": "迷榖。招摇山上的神木，佩之不迷。佩戴就不会迷路。做网名，意思是“我知道自己在哪”。",
+  "corrections": [
+   "“神木”为文章的加称 → 原文只说“有木焉”，并无“神木”之说。",
+   "遗漏最突出的形态 → 其状如榖而黑理，其华四照（花能发光，照亮四周）。"
+  ],
+  "notes": "“榖”为构树，“穀”是其异体/误写（真陵山注释称“穀”应作“榖”）。注释：迷穀一说指穀树，一说特指雌性榖树。与祝余同出招摇之山。"
+ },
+ {
+  "no": 32,
+  "name": "沙棠",
+  "pinyin": "shā táng",
+  "category": "草与木",
+  "type": "木",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.46",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "有木焉，其状如棠，黄华赤实，其味如李而无核，名曰沙棠，可以御水，食之使人不溺。",
+    "translation": "山中有一种树木，形状像棠梨，开黄色的花，结红色的果实，果实的味道如李子一般，没有核，它的名字叫做沙棠，可以用来防水，吃了这种果实，人就不会被淹死。"
+   }
+  ],
+  "description": "昆仑之丘上的树，形状像棠梨，黄花红果，味如李而无核，可御水，吃了使人不溺。",
+  "imagery": "沙棠有避水之意，适合温润而有庇护感的人设。",
+  "article_text": "沙棠。山海中的神木，果实可食。柔和清雅，烟火气里带点仙。",
+  "corrections": [
+   "“山海中的神木”含糊且加称 → 原文只说“有木焉”，出自西次三经昆仑之丘。",
+   "“果实可食”过于笼统 → 形状如棠，黄华赤实，味如李而无核，可以御水，食之使人不溺。"
+  ],
+  "notes": "仅描述一处。"
+ },
+ {
+  "no": 33,
+  "name": "寻竹",
+  "pinyin": "xún zhú",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "17.18",
+    "volume": "大荒北经",
+    "section": null,
+    "quote": "有岳之山，寻竹生焉。",
+    "translation": "有一座岳山，山中长着许多高大的竹。"
+   }
+  ],
+  "description": "大荒北经中，有岳之山上生有寻竹，“寻”为长之意，指高大的竹。",
+  "imagery": "“寻”有长远、追寻之意，适合清正向上的人设。",
+  "article_text": "寻竹。有岳之山，寻竹生焉。长逾千丈的巨竹。正直，虚心，岁寒不凋。",
+  "corrections": [
+   "“长逾千丈”为编造 → 原文仅一句“寻竹生焉”，注释“寻，长”，译文“高大的竹”，无具体长度。",
+   "“正直，虚心，岁寒不凋”为竹的一般文化象征 → 非原文所载。",
+   "文章未标注出处 → 出自大荒北经，非山经。"
+  ],
+  "notes": "出处极短，仅此一句。竹本为草类归属。"
+ },
+ {
+  "no": 34,
+  "name": "薰华",
+  "pinyin": "xūn huā",
+  "category": "草与木",
+  "type": "草",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "9.5",
+    "volume": "海外东经",
+    "section": null,
+    "quote": "有薰华草，朝生夕死。",
+    "translation": "此地长着一种薰华草，每天早晨开花，傍晚就凋谢了。"
+   }
+  ],
+  "description": "海外东经中君子国一带的草，早晨生、傍晚死。",
+  "imagery": "朝开暮谢，美好而短暂，有破碎感。",
+  "article_text": "薰华。君子国里的草，朝生夕死。美好但短暂。适合小说感的人设，有破碎感。",
+  "corrections": [
+   "原文为“有薰华草”，文章表述基本正确；“美好但短暂”为文章的感慨，非原文。"
+  ],
+  "notes": "出自海外东经。后世常作“舜华/木槿”之说，但本书原文未提。"
+ },
+ {
+  "no": 35,
+  "name": "杼檀",
+  "pinyin": "zhù tán",
+  "category": "草与木",
+  "type": "木",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.94",
+    "volume": "中山经",
+    "section": "中次八经",
+    "quote": "曰景山，其上多金、玉，其木多杼、檀。",
+    "translation": "山上有很多金和玉，山中的树木多为栎树和檀树。"
+   }
+  ],
+  "description": "中次八经景山的树木，多为杼（栎木）和檀。",
+  "imagery": "质朴坚实，木材有骨，适合内敛而有底子的人设。",
+  "article_text": "杼檀。景山上多杼檀。柞树和檀树的并称。质朴，但有才华的底子。",
+  "corrections": [
+   "“柞树和檀树”有误 → 注释称“杼”为栎木，译文为栎树和檀树，并非柞树。",
+   "“杼檀”并非固定并称 → 原文是“其木多杼、檀”，两种树以顿号并列。"
+  ],
+  "notes": "景山是中次八经荆山山系首座山；另有3.53、3.68两座同名景山，需区分。"
+ },
+ {
+  "no": 36,
+  "name": "丹木",
+  "pinyin": "dān mù",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.42",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "其上多丹木，员叶而赤茎，黄华而赤实，其味如饴，食之不饥。",
+    "translation": "山上生长着许多丹木，长着圆圆的叶子、红色的茎干，开黄色的花朵，结红色的果实，果实的味道如糖浆一样甜，吃了它就不会感觉到饥饿。"
+   }
+  ],
+  "description": "峚山所生之木，圆叶红茎，黄花红实，其味如饴，食之不饥；以玉膏灌之，五岁则五色清、五味馨。",
+  "imagery": "丹红的枝干配黄花赤实，色彩浓艳，适合做仙木、药树或带暖色调的人名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 37,
+  "name": "文茎",
+  "pinyin": "wén jīng",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.5",
+    "volume": "西山经",
+    "section": "西山一经",
+    "quote": "其上有木焉，名曰文茎，其实如枣，可以已聋。",
+    "translation": "山上有一种树，名叫文茎，结的果实像枣，吃了它可以治疗耳聋。"
+   }
+  ],
+  "description": "符禺之山上的树，果实如枣，可治耳聋。",
+  "imagery": "文茎有纹理优雅的枝茎之意，温文清瘦，适合做书生或文人角色的名字。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 38,
+  "name": "嘉果",
+  "pinyin": "jiā guǒ",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.41",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "爰有嘉果，其实如桃，其叶如枣，黄华而赤柎，食之不劳。",
+    "translation": "这里有一种能结鲜美果实的果树，结出的果实形状像桃，叶子像枣树叶，开黄色的花，长着红色的花萼，人们吃了这种果实，就不会感到疲劳。"
+   }
+  ],
+  "description": "不周山所生的果树，实如桃，叶如枣，黄花赤柎，食之不劳。",
+  "imagery": "嘉者美也，嘉果即佳果，寓意丰美与福泽，适合做甜美温厚人物或果园地名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 39,
+  "name": "萆荔",
+  "pinyin": "bì lì",
+  "category": "草与木",
+  "type": "草",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.4",
+    "volume": "西山经",
+    "section": "西山一经",
+    "quote": "其草有萆荔，状如乌韭，而生于石上，亦缘木而生，食之已心痛。",
+    "translation": "山中还有一种叫萆荔的草，形状如乌韭一般，生长在石头上面，有的也攀援树木生长，吃了它可以治疗心痛的疾病。"
+   }
+  ],
+  "description": "小华山之草，状如乌韭，生于石上，亦缘木而生，食之已心痛。",
+  "imagery": "攀石缘木、柔韧而生的小草，有倔强清雅的气质，也有疗愈心痛的暗示，适合做温柔而坚韧的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 40,
+  "name": "三桑",
+  "pinyin": "sān sāng",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "3.41",
+    "volume": "北山经",
+    "section": "北次二经",
+    "quote": "三桑生之，其树皆无枝，其高百仞。",
+    "translation": "山中长着三棵桑树，树干上没有枝条，高达百仞。"
+   }
+  ],
+  "description": "洹山之上的三棵桑树，树皆无枝，高百仞。",
+  "imagery": "三棵孤直高耸的无枝之桑，有天地间孑然挺立之感，适合做仙境地标或孤高人物的名字。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 41,
+  "name": "夙条",
+  "pinyin": "sù tiáo",
+  "category": "草与木",
+  "type": "草",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.74",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其状如蓍，赤叶而本丛生，名曰夙条，可以为簳",
+    "translation": "形状像蓍草，叶子是红色的，且茎干丛生，这种草名叫夙条，可以用来制作箭杆"
+   }
+  ],
+  "description": "休与山上的一种草，形似蓍草，红叶，根茎丛生，可作箭杆。",
+  "imagery": "夙为清晨，条为枝条，合起来像晨光里的一枝细条。适合早慧清朗的少年或笔名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 42,
+  "name": "黄棘",
+  "pinyin": "huáng jí",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.77",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "名曰黄棘，黄华而员叶，其实如兰，服之不字",
+    "translation": "名叫黄棘，开黄色的花，叶子圆圆的，结出的果实与兰的果实相像，服食了它就不能生育"
+   }
+  ],
+  "description": "苦山上的一种树，开黄花，叶圆，果实像兰，服食后使人不能生育。",
+  "imagery": "黄花圆叶的棘木，明艳中带一点锋芒。适合外表明媚、内里带刺的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 43,
+  "name": "蒙木",
+  "pinyin": "méng mù",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.79",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其叶如槐，黄华而不实，其名曰蒙木，服之不惑",
+    "translation": "它的叶子与槐树叶相似，开黄色的花，不结果实，名叫蒙木，服食了它就不会疑惑"
+   }
+  ],
+  "description": "放皋山上的一种树，叶似槐，开黄花而不结果，服之使人不惑。",
+  "imagery": "蒙有启蒙、蒙蒙之意，而此木偏偏让人不惑，一个名字里藏着由迷到明的转折。适合智者、引路人或书斋之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 44,
+  "name": "栯木",
+  "pinyin": "yòu mù",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.83",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其名曰栯木，服者不妒",
+    "translation": "这种树名叫栯木，人吃了它就不会嫉妒"
+   }
+  ],
+  "description": "泰室山上的一种树，叶如梨叶而有赤色纹理，服之使人不妒。",
+  "imagery": "字形古雅少见，寓意心无嫉妒、宽厚豁达。适合温厚大度的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "与同山的草名䔄草同出5.83。"
+ },
+ {
+  "no": 45,
+  "name": "帝女之桑",
+  "pinyin": "dì nǚ zhī sāng",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.175",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "其上有桑焉，大五十尺，其枝四衢，其叶大尺余，赤理、黄华、青柎，名曰帝女之桑",
+    "translation": "山上有一棵桑树，树围有五丈宽，树枝向四方交错伸展，它的树叶有一尺多长，为红色的纹理、黄色的花、青色的花萼，名叫帝女桑"
+   }
+  ],
+  "description": "宣山上的一棵巨桑，枝向四方交错，叶大尺余，赤纹黄花青萼。",
+  "imagery": "帝女与桑，自带神话感与女性意象，适合神女、王女的称号，或一座桑林小院。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "可简称帝女桑（译文用法）。"
+ },
+ {
+  "no": 46,
+  "name": "灵寿",
+  "pinyin": "líng shòu",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "18.8",
+    "volume": "海内经",
+    "section": null,
+    "quote": "灵寿实华，草木所聚。",
+    "translation": "灵寿木开花结果，各种草木聚集在这里生长。"
+   }
+  ],
+  "description": "都广之野中开花结果的草木，与百草所聚相连。",
+  "imagery": "灵而长寿，名字吉祥，适合沉稳温厚的长者或仙家之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "原文“灵寿实华”，取“灵寿”二字作名。"
+ },
+ {
+  "no": 47,
+  "name": "柜格之松",
+  "pinyin": "jǔ gé zhī sōng",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.9",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "上有青树，名曰柜格之松，日月所出入也。",
+    "translation": "山上长有一种青树，它的名字叫柜格之松，这里是日月升降出入的地方。"
+   }
+  ],
+  "description": "方山上的青色树木，所在是日月出入之处。",
+  "imagery": "青松立于日月出入之地，有孤绝清峻之气，适合剑客、隐者或庭院名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "“柜”字读音有争议，此处按通行读 jǔ，也可简取“柜格”。"
+ },
+ {
+  "no": 48,
+  "name": "甘华",
+  "pinyin": "gān huá",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "14.29",
+    "volume": "大荒东经",
+    "section": null,
+    "quote": "甘华、甘柤",
+    "translation": "甘华、甘柤"
+   }
+  ],
+  "description": "多处出现的美木，常与甘柤并称，生于遗玉、百谷所在之地。",
+  "imagery": "甘美之华，甜而不腻，适合明亮温柔的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "15.28记其“枝干皆赤，黄叶”；另见8.20、16.17等。"
+ },
+ {
+  "no": 49,
+  "name": "玗琪",
+  "pinyin": "yú qí",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "11.20",
+    "volume": "海内西经",
+    "section": null,
+    "quote": "文玉树、玗琪树、不死树",
+    "translation": "文玉树、玗琪树、不死树"
+   }
+  ],
+  "description": "昆仑开明兽之北的树木，与文玉树、不死树并列。",
+  "imagery": "玉名入树，珠光琪色，兼具玉与木的清贵，适合高洁之人。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "原文称“玗琪树”，取“玗琪”二字作名。"
+ },
+ {
+  "no": 50,
+  "name": "三株树",
+  "pinyin": "sān zhū shù",
+  "category": "草与木",
+  "type": "木",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "6.11",
+    "volume": "海外南经",
+    "section": null,
+    "quote": "三株树在厌火北，生赤水上，其为树如柏，叶皆为珠。",
+    "translation": "三株树在厌火国的北边，生长在赤水岸边，这种树形状与柏树相似，叶子都是珍珠。"
+   }
+  ],
+  "description": "生长在赤水岸边的树，形似柏树，叶子皆为珍珠。",
+  "imagery": "满树珠叶，临水生辉，适合作奇幻场景中的神树或宝物之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 51,
+  "name": "鸾凤",
+  "pinyin": "luán fèng",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "article",
+  "verdict": "化用（非原词）",
+  "derived_from": "鸾鸟自歌，凤鸟自舞",
+  "sources": [
+   {
+    "id": "7.18",
+    "volume": "海外西经",
+    "section": null,
+    "quote": "鸾鸟自歌，凤鸟自舞。",
+    "translation": "鸾鸟自由地歌唱，凤鸟自在地起舞。"
+   },
+   {
+    "id": "16.17",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "鸾凤自歌，凤鸟自舞",
+    "translation": "鸾鸟自由地歌唱，凤鸟自在地起舞"
+   }
+  ],
+  "description": "山海经中鸾鸟、凤鸟是两种五彩的凤凰类神鸟，多处记载“鸾鸟自歌，凤鸟自舞”，用于描写太平乐土。",
+  "imagery": "一歌一舞，成对而有古意，适合情侣号或搭档名。",
+  "article_text": "鸾凤。鸾鸟自歌，凤鸟自舞。比“凤凰”少一分喜庆，多一分古意。情侣号一个鸾一个凤，刚好。",
+  "corrections": [
+   "“鸾凤”并非独立词条，是“鸾鸟”“凤鸟”的合称化用 → 原文为“鸾鸟自歌，凤鸟自舞”（仅大荒西经沃之野一处写作“鸾凤自歌”）"
+  ],
+  "notes": "“鸾鸟自歌，凤鸟自舞”在海外西经、大荒南经、大荒西经、海内经多处出现，引文本身准确。大荒西经另有“五采鸟三名：皇鸟、鸾鸟、凤鸟”。"
+ },
+ {
+  "no": 52,
+  "name": "青鸾",
+  "pinyin": "qīng luán",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "article",
+  "verdict": "化用（非原词）",
+  "derived_from": "鸾鸟 + 三青鸟",
+  "sources": [
+   {
+    "id": "2.25",
+    "volume": "西山经",
+    "section": "西次二经",
+    "quote": "有鸟焉，其状如翟而五采文，名曰鸾鸟，见则天下安宁。",
+    "translation": "山里有一种鸟，形状像长尾野鸡，身上有五彩斑纹，它的名字叫作鸾鸟，只要它一出现，天下就会安宁。"
+   },
+   {
+    "id": "12.3",
+    "volume": "海内北经",
+    "section": null,
+    "quote": "其南有三青鸟，为西王母取食。",
+    "translation": "她的南面有三青鸟，专门负责给西王母取食。"
+   }
+  ],
+  "description": "女床之山的鸾鸟形如长尾野鸡、羽有五彩，现则天下安宁；另有三青鸟是西王母的取食者。“青鸾”一词原文没有。",
+  "imagery": "青色的神鸟，兼有鸾的祥瑞与青鸟的信使气质，清雅有灵性。",
+  "article_text": "青鸾。女床之山有鸟名鸾，状如翟而五采文。西王母的信使。比“青鸟”多一层神性。",
+  "corrections": [
+   "“青鸾”不是山海经原词，系“鸾鸟”与“青鸟”糅合 → 原文只有“鸾鸟”（女床之山）和“三青鸟”（西王母所属）",
+   "鸾鸟是“五采文”，并非青色；文章把女床山的鸾鸟与西王母的青鸟混为一谈",
+   "“西王母的信使”夸大 → 原文只说三青鸟“为西王母取食”，即觅食供给，未称信使（信使说见于后世文献）"
+  ],
+  "notes": "三青鸟另见西山经三危之山、大荒西经（大鵹、少鵹、青鸟，赤首黑目）。"
+ },
+ {
+  "no": 53,
+  "name": "重明",
+  "pinyin": "chóng míng",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "在 862 条原文、译文、注释中检索“重明”无任何结果，山海经中没有重明鸟。",
+  "imagery": "（不建议作为山海经名字使用，可改称出处。）",
+  "article_text": "重明。重明鸟，两只眼睛各有两个眼珠。看得比谁都清楚。适合做观察类内容的人设。",
+  "corrections": [
+   "“重明鸟”不见于山海经 → 数据中检索无此词；重瞳之说与山海经无关"
+  ],
+  "notes": "重明鸟的说法常见于《拾遗记》（尧时重明之鸟）等后世文献；本数据未收，网上资料不作依据，出处仅供参考。"
+ },
+ {
+  "no": 54,
+  "name": "当扈",
+  "pinyin": "dāng hù",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.67",
+    "volume": "西山经",
+    "section": "西次四经",
+    "quote": "其鸟多当扈，其状如雉，以其髯飞，食之不眴目。",
+    "translation": "山里的鸟多为当扈，这种鸟的形状像野鸡，它借助自己长长的胡子飞翔，人们吃了它的肉，可以使眼睛不昏花。"
+   }
+  ],
+  "description": "上申之山（山上无草木、多大石）的鸟，形如野鸡，靠颊上的长须飞翔，吃它的肉能使眼睛不昏花。",
+  "imagery": "怪异而倔强，不靠翅膀靠胡须，适合特立独行、不走寻常路的人设。",
+  "article_text": "当扈。上申之山的鸟，用胡子飞。冷到大部分人以为是乱码。正合适。",
+  "corrections": [
+   "“用胡子飞”略有简化 → 原文为“以其髯飞”，髯指两颊的须，且该鸟“状如雉”，是野鸡形状的鸟"
+  ],
+  "notes": "山名、鸟名与“以其髯飞”基本准确，仅略去形态“状如雉”及食之“不眴目”。"
+ },
+ {
+  "no": 55,
+  "name": "白泽",
+  "pinyin": "bái zé",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "在 862 条原文、译文、注释中检索“白泽”及“通万物之情”均无结果，山海经中没有白泽。",
+  "imagery": "（不建议作为山海经名字使用。）",
+  "article_text": "白泽。能言语，通万物之情，知见神之事。最有学识的兽。做知识号的人，用它不用解释。",
+  "corrections": [
+   "白泽并非山海经神兽 → 数据中检索无此名，文章所引“能言语，通万物之情”不是山海经原文"
+  ],
+  "notes": "白泽的说法常见于《云笈七签》所引轩辕黄帝故事及《白泽图》等后世文献；本数据未收，仅供参考。"
+ },
+ {
+  "no": 56,
+  "name": "文鳐",
+  "pinyin": "wén yáo",
+  "category": "兽与鸟",
+  "type": "鱼",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.44",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "是多文鳐鱼，状如鲤鱼，鱼身而鸟翼，苍文而白首赤喙，常行西海，游于东海，以夜飞。",
+    "translation": "水中有很多文鳐鱼，形似鲤鱼，长着鱼的身子、鸟的翅膀、苍色的斑纹、白色的头、红色的嘴，常常在西海活动，在东海畅游，夜里时常跳出水面飞翔。"
+   }
+  ],
+  "description": "泰器之山观水中的文鳐鱼，形似鲤，鱼身鸟翼，苍纹白首赤喙，常行西海、游东海，夜里飞，吃了可治癫狂，现则天下大丰收。",
+  "imagery": "鱼而能飞，夜行水上，清奇灵动，有水意又不落俗套。",
+  "article_text": "文鳐。神鱼，飞行于西海之外。有水意，不落俗套。",
+  "corrections": [
+   "“飞行于西海之外”不准确 → 原文为产于泰器之山观水，“常行西海，游于东海，以夜飞”，并非“西海之外”",
+   "“神鱼”为概括，原文只称文鳐鱼，未称神鱼；漏写其见则天下大穰的征兆"
+  ],
+  "notes": "原文称“鱼身而鸟翼”，“飞”仅在夜间。"
+ },
+ {
+  "no": 57,
+  "name": "帝江",
+  "pinyin": "dì jiāng",
+  "category": "兽与鸟",
+  "type": "神",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.58",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "有神焉，其状如黄囊，赤如丹火，六足四翼，浑敦无面目，是识歌舞，实为帝江也。",
+    "translation": "山中有一位神，他的形状像黄色的皮囊，红如火焰，长着六只脚、四只翅膀，脑袋部位浑沌一团，分不清面目，却会唱歌跳舞，它其实就是帝江。"
+   }
+  ],
+  "description": "天山中的神，形如黄色皮囊、赤红似火，六足四翼，浑沌无面目，却懂歌舞。",
+  "imagery": "混沌无相而能歌善舞，神秘而有创造力，适合设计、艺术类人设。",
+  "article_text": "帝江。混沌而神秘，两个字辨识度极高。做设计或艺术号，名字本身就是态度。",
+  "corrections": [],
+  "notes": "文章未写出处，仅作意象描述，与原文“浑敦无面目”相符；原文称“有神焉”，类型按神，不是兽或鸟。"
+ },
+ {
+  "no": 58,
+  "name": "离朱",
+  "pinyin": "lí zhū",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "11.20",
+    "volume": "海内西经",
+    "section": null,
+    "quote": "又有离朱、木禾、柏树、甘水、圣木曼兑。",
+    "translation": "这里还有离朱，木禾、柏树、甘甜的泉水及圣木曼兑。"
+   },
+   {
+    "id": "6.23",
+    "volume": "海外南经",
+    "section": null,
+    "quote": "爰有熊、罴、文虎、蜼、豹、离朱、视肉。",
+    "translation": "山中有熊、罴、带斑纹的虎、长尾猿、豹子、离朱、视肉。"
+   }
+  ],
+  "description": "山海经中离朱只作为名字出现，在狄山、开明兽北等地与熊罴、视肉等并列；注释称其为传说中的神禽。",
+  "imagery": "名字本身有明亮、锐利的气质，可作为洞察类人设的名字，但寓意属后世附会。",
+  "article_text": "离朱。神鸟，目光极明。清醒，锐利。适合做评论或洞察类内容。",
+  "corrections": [
+   "“目光极明”不见于山海经 → 原文只列名“离朱”，无任何形态或能力描写；“目光极明”来自后世（如《庄子》“离朱之明”）"
+  ],
+  "notes": "“神鸟”仅出自注释（传说中的一种神禽）；原文未交代它是鸟。离朱另见海外北经、大荒南经、大荒北经（常与视肉并列）。"
+ },
+ {
+  "no": 59,
+  "name": "长琴",
+  "pinyin": "cháng qín",
+  "category": "兽与鸟",
+  "type": "人物",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.12",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "有榣山，其上有人，号曰太子长琴。颛顼生老童，老童生祝融，祝融生太子长琴，是处榣山，始作乐风。",
+    "translation": "还有座榣山，山上住着一个人，名叫太子长琴。颛顼生了老童，老童生了祝融，祝融生了太子长琴，太子长琴住在榣山之上，开始创作乐曲。"
+   }
+  ],
+  "description": "太子长琴是祝融之子、颛顼的曾孙，居榣山，开始创作乐曲。",
+  "imagery": "与乐曲同名，有艺术气质，适合音乐、创作类人设。",
+  "article_text": "长琴。祝融生太子长琴，始作乐风。琴不离身，琴声引百鸟。艺术号绝配。",
+  "corrections": [
+   "“琴不离身，琴声引百鸟”为编造 → 原文只说“始作乐风”，无琴不离身，更无引百鸟",
+   "本名是“太子长琴”，是人物，不是兽或鸟"
+  ],
+  "notes": "祝融生太子长琴、始作乐风的前半句准确；榣山读 yáo。"
+ },
+ {
+  "no": 60,
+  "name": "獙獙",
+  "pinyin": "bì bì",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "4.28",
+    "volume": "东山经",
+    "section": "东次二经",
+    "quote": "有兽焉，其状如狐而有翼，其音如鸿雁，其名曰獙獙，见则天下大旱。",
+    "translation": "山中有一种兽，它的形状像狐狸，身上生有翅膀，叫声似大雁的鸣叫声，这种兽名叫獙獙，只要它一出现，天下就会发生大旱灾。"
+   }
+  ],
+  "description": "姑逢之山（无草木、多金玉）的兽，形如狐而有翼，叫声像鸿雁，现则天下大旱。",
+  "imagery": "生僻而独特，狐形带翼，有灵动与不安的气质，几乎不会撞名。",
+  "article_text": "獙獙。姑逢之山有兽，状如狐而有翼。冷门到搜狗输入法都要找半天。正因如此，没人跟你撞名。",
+  "corrections": [
+   "漏写关键征兆 → 原文“见则天下大旱”，是凶兆，与标题“不凶”不符"
+  ],
+  "notes": "文章对山名、形态的说法准确；“搜狗输入法”之说非山海经内容。"
+ },
+ {
+  "no": 61,
+  "name": "英招",
+  "pinyin": "yīng sháo",
+  "category": "兽与鸟",
+  "type": "神",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.45",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "神英招司之，其状马身而人面，虎文而鸟翼，徇于四海",
+    "translation": "由天神英招负责管理，英招长着马身人面，身上有虎一样的斑纹，并长有鸟的翅膀，（英招）在四海巡行"
+   }
+  ],
+  "description": "槐江山的天神，司掌帝之平圃，马身人面，虎文鸟翼，巡行四海。",
+  "imagery": "英姿招展，守圃而行遍四海，适合做守护者、巡游使者类角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 62,
+  "name": "瞿如",
+  "pinyin": "qú rú",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.30",
+    "volume": "南山经",
+    "section": "南次三经",
+    "quote": "有鸟焉，其状如䴔而白首、三足、人面，其名曰瞿如，其鸣自号也。",
+    "translation": "山中有一种鸟，形状像䴔，长着白色的脑袋、三只脚、人一样的脸，它的名字叫瞿如，发出的声音就像在喊自己的名字。"
+   }
+  ],
+  "description": "祷过山之鸟，形如䴔，白首、三足、人面，鸣声如自呼其名。",
+  "imagery": "瞿如读音顺口，有惊顾之态，又带点灵动的羽族气质，适合做轻盈机警的人物或网名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 63,
+  "name": "灌灌",
+  "pinyin": "guàn guàn",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.8",
+    "volume": "南山经",
+    "section": "南山一经",
+    "quote": "有鸟焉，其状如鸠，其音若呵，名曰灌灌，佩之不惑。",
+    "translation": "山中有一种鸟，形状像鸠，叫声像人们大声斥骂的声音，这种鸟的名字叫灌灌，把它的羽毛佩戴在身上，人就不会迷惑。"
+   }
+  ],
+  "description": "青丘山之鸟，形如鸠，其音若呵，佩之不惑。",
+  "imagery": "叠字软糯可爱，又暗含不惑的寓意，适合做萌系或清醒通透的人设。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 64,
+  "name": "冉遗",
+  "pinyin": "rǎn yí",
+  "category": "兽与鸟",
+  "type": "鱼",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.76",
+    "volume": "西山经",
+    "section": "西次四经",
+    "quote": "是多冉遗之鱼，鱼身、蛇首、六足，其目如马耳，食之使人不眯，可以御凶。",
+    "translation": "涴水中有很多冉遗鱼，长着鱼一样的身子、蛇一样的脑袋，有六只脚，眼睛的形状如马的耳朵一般，人吃了这种鱼的肉就不会梦魇，还可以用它来防御凶险。"
+   }
+  ],
+  "description": "英鞮山涴水中的鱼，鱼身蛇首六足，目如马耳，食之使人不眯，可御凶。",
+  "imagery": "冉冉遗世，名字轻盈而带远意，适合做水边隐士或避凶守夜的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 65,
+  "name": "幽鴳",
+  "pinyin": "yōu yàn",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "3.10",
+    "volume": "北山经",
+    "section": "北山一经",
+    "quote": "有兽焉，其状如禺而文身，善笑，见人则卧，名曰幽鴳，其鸣自呼。",
+    "translation": "山中有一种野兽，形状与猕猴相似，身上有花纹，常常发出笑声，看见人就卧倒在地，这种兽名叫幽鴳，它的叫声像是在自呼其名。"
+   }
+  ],
+  "description": "边春山之兽，形如禺而文身，善笑，见人则卧。",
+  "imagery": "幽字带静谧，鴳字罕见，冷僻而有趣，适合做含笑而慵懒、见人则卧的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 66,
+  "name": "朏朏",
+  "pinyin": "fěi fěi",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.12",
+    "volume": "中山经",
+    "section": "中山一经",
+    "quote": "名曰朏朏，养之可以已忧",
+    "translation": "人们饲养它可以治疗忧愁"
+   }
+  ],
+  "description": "霍山中的一种兽，形似狸而白尾有鬣，饲养它可以解忧。",
+  "imagery": "叠字软糯，原文自带疗愈属性，是排遣忧愁的小兽。适合治愈系宠物、温柔角色的昵称。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "原文作朏朏，部分文本作胐胐。"
+ },
+ {
+  "no": 67,
+  "name": "青耕",
+  "pinyin": "qīng gēng",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.156",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "名曰青耕，可以御疫，其鸣自叫",
+    "translation": "这种鸟名叫青耕，可以用来抵御瘟疫，它的叫声像是在喊自己的名字"
+   }
+  ],
+  "description": "堇理山中的一种鸟，形似鹊，青身白喙白目白尾，可御疫。",
+  "imagery": "青耕如青衣的耕者，朴素安宁，又有驱疫护民的寓意。适合医者、守护者或田园系人设。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 68,
+  "name": "婴勺",
+  "pinyin": "yīng sháo",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.154",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "其名曰婴勺，其状如鹊，赤目、赤喙、白身，其尾若勺",
+    "translation": "名叫婴勺，它的形状与喜鹊相似，长着红色的眼睛、红色的嘴巴、白色的身子，尾巴形状像勺子"
+   }
+  ],
+  "description": "支离山中的一种鸟，形似鹊，赤目赤喙白身，尾如勺，鸣声似自呼其名。",
+  "imagery": "婴勺轻巧灵动，红白相间、尾若小勺，有孩童般的天真。适合少女或灵巧的小妖。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 69,
+  "name": "夫诸",
+  "pinyin": "fū zhū",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.27",
+    "volume": "中山经",
+    "section": "中次三经",
+    "quote": "有兽焉，其状如白鹿而四角，名曰夫诸，见则其邑大水",
+    "translation": "山中有一种兽，它的形状像白鹿，头上长有四只角，名叫夫诸"
+   }
+  ],
+  "description": "敖岸山中的一种兽，形似白鹿而四角，出现则有水灾。",
+  "imagery": "白鹿四角，既圣洁又带一丝预兆的不安。适合水系灵兽或带宿命感的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 70,
+  "name": "泰逢",
+  "pinyin": "tài féng",
+  "category": "兽与鸟",
+  "type": "神",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.31",
+    "volume": "中山经",
+    "section": "中次三经",
+    "quote": "吉神泰逢司之，其状如人而虎尾",
+    "translation": "一位名叫泰逢的吉祥之神掌管着这座山，他形状似人，长着老虎一样的尾巴"
+   }
+  ],
+  "description": "和山之神，被称为吉神，形如人而有虎尾，出入有光，能动天地之气。",
+  "imagery": "泰与逢皆是吉意，合为遇见泰平。适合温厚强大的守护神或族长。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "原文：出入有光，泰逢神动天地气也。"
+ },
+ {
+  "no": 71,
+  "name": "吉量",
+  "pinyin": "jí liàng",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "12.5",
+    "volume": "海内北经",
+    "section": null,
+    "quote": "有文马，缟身朱鬣，目若黄金，名曰吉量，乘之寿千岁。",
+    "translation": "这里有一种带有斑纹的马，全身呈白色，有红色的鬃毛，眼睛像黄金一样闪闪发光，这种马名叫吉量，人只要骑过它就能寿达千岁。"
+   }
+  ],
+  "description": "犬封国的文马，白身红鬃，目如黄金，骑乘可寿千岁。",
+  "imagery": "吉祥与度量，名字吉利而不俗，适合骏马坐骑或温润的少年。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 72,
+  "name": "翳鸟",
+  "pinyin": "yì niǎo",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "18.25",
+    "volume": "海内经",
+    "section": null,
+    "quote": "有五采之鸟，飞蔽一乡，名曰翳鸟。",
+    "translation": "山中有一种五彩斑斓的鸟，它们在空中成群飞翔，能遮住一个地区的上空，名叫翳鸟。"
+   }
+  ],
+  "description": "蛇山的五彩之鸟，飞起来能遮蔽一乡。",
+  "imagery": "翳为荫蔽，五彩遮天，既有华美又有朦胧感，适合神秘的角色。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 73,
+  "name": "乘黄",
+  "pinyin": "chéng huáng",
+  "category": "兽与鸟",
+  "type": "兽",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "7.20",
+    "volume": "海外西经",
+    "section": null,
+    "quote": "有乘黄，其状如狐，其背上有角，乘之寿二千岁。",
+    "translation": "有一种名叫乘黄的兽，它的形状与狐相似，背上长着角，人若骑在它的身上，就能活两千岁。"
+   }
+  ],
+  "description": "白民国的异兽，形如狐，背有角，骑乘可寿二千岁。",
+  "imagery": "乘黄而行，有逍遥长生之意，适合飘逸的侠客或坐骑。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 74,
+  "name": "弇兹",
+  "pinyin": "yǎn zī",
+  "category": "兽与鸟",
+  "type": "神",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.27",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "有神，人面鸟身，珥两青蛇，践两赤蛇，名曰弇兹。",
+    "translation": "这位神人长着人面鸟身，他以两条青蛇作耳饰，脚踏两条赤蛇，名字叫做弇兹。"
+   }
+  ],
+  "description": "西海小洲上的神，人面鸟身，耳佩青蛇、脚踏赤蛇。",
+  "imagery": "字形古雅难得，神鸟之姿，适合作神明、角色或笔名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "弇字读 yǎn，兹读 zī；同类西海之神另见禺强、禺䝞。"
+ },
+ {
+  "no": 75,
+  "name": "鸣鸟",
+  "pinyin": "míng niǎo",
+  "category": "兽与鸟",
+  "type": "鸟",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.25",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "有弇州之山，五采之鸟仰天，名曰鸣鸟。",
+    "translation": "有一座弇州山，这里有一种五彩斑斓的鸟仰面向天，这种鸟名叫鸣鸟。"
+   }
+  ],
+  "description": "弇州之山上仰天而立的五彩鸟。",
+  "imagery": "仰天长鸣，朴素有诗意，适合歌者、乐师或清朗的网名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 76,
+  "name": "乐游",
+  "pinyin": "lè yóu",
+  "category": "地名与状态",
+  "type": "山",
+  "origin": "article",
+  "verdict": "有误已修正",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.47",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "曰乐游之山。桃水出焉，西流注于稷泽，是多白玉，其中多䱻鱼，其状如蛇而四足，是食鱼。",
+    "translation": "名叫乐游山。桃水发源于乐游山，向西流入稷泽，（稷泽）水中有很多白玉，还生有很多䱻鱼"
+   }
+  ],
+  "description": "乐游山在西次三经，桃水发源于此，向西流入稷泽；白玉出在稷泽水中，水里还有四足如蛇的䱻鱼。",
+  "imagery": "名字有闲游自在之意，山下水中藏玉，适合外表散淡、内里有才华的人设。",
+  "article_text": "乐游。乐游之山，桃水出焉，多白玉。逍遥自在，但底下有玉。",
+  "corrections": [
+   "「多白玉」被说成乐游山所有 → 依据译文，白玉在桃水所注的稷泽水中，山上并未说产玉；文章还略去了水中的䱻鱼。"
+  ],
+  "notes": "山名、桃水出焉属实；「逍遥自在」为作者发挥。"
+ },
+ {
+  "no": 77,
+  "name": "沃民",
+  "pinyin": "wò mín",
+  "category": "地名与状态",
+  "type": "国族",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.17",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "有沃之国，沃民是处。沃之野，凤鸟之卵是食，甘露是饮。",
+    "translation": "有一个沃民国，沃民就在这里生活居住。他们生活在沃野之上，以凤鸟的卵为食，以甘露为饮品。"
+   },
+   {
+    "id": "16.17",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "鸾凤自歌，凤鸟自舞，爰有百兽，相群是处，是谓沃之野。",
+    "translation": "鸾鸟自由地歌唱，凤鸟自在地起舞，这里还有各种各样的野兽，它们成群结队地生活在一起，这里就是所谓的沃野。"
+   }
+  ],
+  "description": "大荒西经中的沃民之国，居于沃野，食凤鸟卵、饮甘露，鸾鸟自歌、凤鸟自舞、百兽成群。",
+  "imagery": "衣食无忧、歌舞升平的乐土，适合作网名表达从容富足的生活态度。",
+  "article_text": "沃民。沃民之国，鸾凤自歌，凤鸟自舞，百兽相群。一个吃饱了唱歌跳舞的地方。做网名，是一种生活声明。",
+  "corrections": [],
+  "notes": "文章引文「沃民之国」实为原文「有沃之国，沃民是处」的缩写，「鸾凤自歌，凤鸟自舞，百兽相群」也是原文句子的节略改写，大意无误。"
+ },
+ {
+  "no": 78,
+  "name": "不愁",
+  "pinyin": "bù chóu",
+  "category": "地名与状态",
+  "type": "木",
+  "origin": "article",
+  "verdict": "化用（非原词）",
+  "derived_from": "帝休",
+  "sources": [
+   {
+    "id": "5.82",
+    "volume": "中山经",
+    "section": "中次七经",
+    "quote": "其上有木焉，其名曰帝休，叶状如杨，其枝五衢，黄华黑实，服者不怒。",
+    "translation": "山上长着一种树，名叫帝休，叶子形状与杨树叶相似，树枝交错伸展，开黄色的花，结黑色的果实，吃了它的果实就不会发怒。"
+   }
+  ],
+  "description": "帝休是中次七经少室山上的树，开黄花结黑果，服食者不发怒；原文并无「不愁」之名。",
+  "imagery": "借帝休的「不怒」化为「不愁」，寓意无忧无虑，但属后人造词。",
+  "article_text": "不愁。帝休的别称。直接，但不浅。因为有《山海经》兜底。",
+  "corrections": [
+   "「不愁」是帝休的别称 → 山海经中无此别称；帝休的功效是「服者不怒」，不是不愁，「不愁」为作者自造，原词应为「帝休」。"
+  ],
+  "notes": "「有山海经兜底」的说法不成立：兜底的是帝休，而非「不愁」。"
+ },
+ {
+  "no": 79,
+  "name": "肃慎",
+  "pinyin": "sù shèn",
+  "category": "地名与状态",
+  "type": "国族",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "7.21",
+    "volume": "海外西经",
+    "section": null,
+    "quote": "肃慎之国在白民北。有树名曰雄常，先入伐帝，于此取之。",
+    "translation": "肃慎国位于白民国之北。该国有一种树名叫雄常，只要有圣人称帝，就取此树的树皮来做衣服。"
+   },
+   {
+    "id": "17.3",
+    "volume": "大荒北经",
+    "section": null,
+    "quote": "有肃慎氏之国。",
+    "translation": "有一个肃慎氏国。"
+   }
+  ],
+  "description": "海外西经载肃慎国在白民国之北，产雄常树；大荒北经另有肃慎氏之国，在不咸山一带。",
+  "imagery": "字面端肃谨慎，沉稳庄重，适合稳重内敛的人设。",
+  "article_text": "肃慎。肃慎之国，在白民北。沉稳，庄重。适合不想显得轻浮的人。",
+  "corrections": [],
+  "notes": "「在白民北」与海外西经完全一致；「沉稳，庄重」为字面意象。大荒北经另有一处肃慎氏之国，位置不同。"
+ },
+ {
+  "no": 80,
+  "name": "流宛",
+  "pinyin": "liú wǎn",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "山海经中没有「流宛」一词，也无任何含「宛」字的地名、物名；「流」只见于河水「流注」之类的叙述与「流沙」等。",
+  "imagery": "纯属现代人拼合的意象词，柔软流动，可作文学化取名，但不能说出自山海经。",
+  "article_text": "流宛。取山海水泽意象，柔软流动。像一场很轻的春水。不甜腻。",
+  "corrections": [
+   "文章把「流宛」放进山海经名字之列 → 经检索全书无「流宛」「宛」，为作者编造；「取山海水泽意象」只是自述，并无原文依据。"
+  ],
+  "notes": "全文检索「宛」无结果。"
+ },
+ {
+  "no": 81,
+  "name": "灵泽",
+  "pinyin": "líng zé",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "山海经中没有「灵泽」一词；只有「灵山」（中次八经、大荒西经等）和许多「某泽」（稷泽、泑泽、泰泽等）。",
+  "imagery": "山有灵、水成泽的拼合词，温润，但并非山海经原词。",
+  "article_text": "灵泽。山川有灵，万物承泽。温润干净。男女皆可。",
+  "corrections": [
+   "「山川有灵，万物承泽」是作者自行解释 → 原书无「灵泽」，两字只是分别见于「灵山」与各泽名。"
+  ],
+  "notes": "可联想的原词有「灵山」（5.106）。"
+ },
+ {
+  "no": 82,
+  "name": "白於",
+  "pinyin": "bái yū",
+  "category": "地名与状态",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.71",
+    "volume": "西山经",
+    "section": "西次四经",
+    "quote": "曰白于之山，上多松、柏，下多栎、檀，其兽多㸲牛、羬羊，其鸟多鸮。",
+    "translation": "名叫白于山，山上长着很多松树和柏树，山下长着很多栎树和檀树，山中的野兽多为㸲牛、羬羊，鸟多为鸮。"
+   }
+  ],
+  "description": "白于山在西次四经，山上多松柏，山下多栎、檀；洛水出其南，夹水出其北。",
+  "imagery": "松柏常青，山中清冷孤高，适合沉静有骨气的人设。",
+  "article_text": "白於。白於之山，上多松柏。松柏的底子，清冷但不寡淡。",
+  "corrections": [],
+  "notes": "本数据中写作「白于之山」，「於」是「于」的异写；文章「上多松柏」属实，但漏掉下多栎、檀。"
+ },
+ {
+  "no": 83,
+  "name": "封阳",
+  "pinyin": "fēng yáng",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "山海经中没有「封阳」；仅有封渊（大荒北经，赤泽水名）、封石（中山经多山有产）、并封、犬封国、封豕等，无「封阳」，也无「封有赐爵之意」的说法。",
+  "imagery": "「封」与「阳」的拼合，有开阔明朗的现代意象，但并非山海经词汇。",
+  "article_text": "封阳。封有赐爵之意，阳是明朗。有贵人运的暗示，但不直说。",
+  "corrections": [
+   "「封有赐爵之意」「有贵人运」 → 山海经中的「封」并无赐爵含义，如封渊是水名、封石是矿物；「封阳」为作者编造。"
+  ],
+  "notes": "相近原词见 17.1「封渊」、5.136「封石」，皆与封阳无关。"
+ },
+ {
+  "no": 84,
+  "name": "迦南",
+  "pinyin": "jiā nán",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "article",
+  "verdict": "不见于山海经",
+  "derived_from": null,
+  "sources": [],
+  "description": "「迦南」是《圣经》中的地名 Canaan，不属于山海经或中国古籍；山海经只有「不死之山」（海内经，18.6）、「不死民」「不死之国」，以及多处「甘水」，没有「不死之丘，甘水出焉」。",
+  "imagery": "借异域圣地之名，听感悠远，但与山海经无关。",
+  "article_text": "迦南。不死之丘，甘水出焉。借圣地之名，祈康健长乐。",
+  "corrections": [
+   "「不死之丘，甘水出焉」 → 原文无此句；仅有「有山名不死之山」（18.6）和别处的「甘水」（如 14.1「甘山者，甘水出焉」），文章把它们拼接并套在迦南之上，迦南为《圣经》地名。"
+  ],
+  "notes": "全书无「迦南」；「不死之丘」也无原词，近似原词是 18.6「不死之山」。"
+ },
+ {
+  "no": 85,
+  "name": "宜苏",
+  "pinyin": "yí sū",
+  "category": "地名与状态",
+  "type": "山",
+  "origin": "article",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.30",
+    "volume": "中山经",
+    "section": "中次三经",
+    "quote": "曰宜苏之山，其上多金玉，其下多蔓居之木。",
+    "translation": "名叫宜苏山，山上有很多金和玉，山下长着许多蔓居木。"
+   }
+  ],
+  "description": "宜苏山在中次三经，山上多金玉，山下多蔓居木，滽滽水出此山，北流入黄河，水中多黄贝。",
+  "imagery": "富庶而内敛，名字读来温和，适合稳健、有底蕴的人设。",
+  "article_text": "宜苏。宜苏之山，其上多金玉。富饶，但不炫耀。",
+  "corrections": [],
+  "notes": "文章说法与原文一致。"
+ },
+ {
+  "no": 86,
+  "name": "育遗",
+  "pinyin": "yù yí",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.33",
+    "volume": "南山经",
+    "section": "南次三经",
+    "quote": "其南有谷，曰育遗，多怪鸟，凯风自是出。",
+    "translation": "它的南面有一个山谷，名叫育遗，谷中有许多怪鸟，南风从这个山谷中吹出。"
+   }
+  ],
+  "description": "旄山之尾南面的山谷，多怪鸟，凯风自此谷吹出。",
+  "imagery": "育遗有孕育与遗留之意，是风的诞生地，适合做幽谷、秘境或小说中的发源之地。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 87,
+  "name": "丹林",
+  "pinyin": "dān lín",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "3.62",
+    "volume": "北山经",
+    "section": "北次三经",
+    "quote": "其东有林焉，名曰丹林。",
+    "translation": "这座山的东面有一片树林，叫作丹林。"
+   }
+  ],
+  "description": "谒戾山东面的一片林，名曰丹林，丹林之水自此出，南流注于河。",
+  "imagery": "红叶如火的树林，画面感强，适合做枫林、归隐之地或红衣人物的名字。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 88,
+  "name": "平圃",
+  "pinyin": "píng pǔ",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.45",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "实惟帝之平圃，神英招司之",
+    "translation": "槐江山其实是黄帝成仙后的住所，由天神英招负责管理"
+   }
+  ],
+  "description": "槐江山上帝之平圃，由神英招司守。",
+  "imagery": "天帝的园圃，平整澄净，适合做仙家花园、庄园或安宁的心境之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 89,
+  "name": "凯风",
+  "pinyin": "kǎi fēng",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "1.33",
+    "volume": "南山经",
+    "section": "南次三经",
+    "quote": "其南有谷，曰育遗，多怪鸟，凯风自是出。",
+    "translation": "它的南面有一个山谷，名叫育遗，谷中有许多怪鸟，南风从这个山谷中吹出。"
+   }
+  ],
+  "description": "南次三经中，旄山之尾南谷育遗，凯风自是出。",
+  "imagery": "凯风为和暖的南风，温柔明亮，适合做温暖开朗的人物名或春日意象的网名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 90,
+  "name": "不劳",
+  "pinyin": "bù láo",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "2.41",
+    "volume": "西山经",
+    "section": "西次三经",
+    "quote": "食之不劳。",
+    "translation": "人们吃了这种果实，就不会感到疲劳。"
+   }
+  ],
+  "description": "不周山嘉果的功效，食之不劳。",
+  "imagery": "不劳即不疲不倦，有从容淡泊之意，适合做云淡风轻的人设或佛系网名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 91,
+  "name": "清泠之渊",
+  "pinyin": "qīng líng zhī yuān",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.150",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "常游清泠之渊，出入有光",
+    "translation": "他常常到清泠渊巡游，出入时发出闪闪的光亮"
+   }
+  ],
+  "description": "神耕父常游之处，耕父出入有光。",
+  "imagery": "清泠二字有水声清冷之感，渊则深邃，适合作秘境、湖泊、剑名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "译文作清泠渊。"
+ },
+ {
+  "no": 92,
+  "name": "桃林",
+  "pinyin": "táo lín",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.71",
+    "volume": "中山经",
+    "section": "中次六经",
+    "quote": "其北有林焉，名曰桃林，是广员三百里，其中多马",
+    "translation": "山的北面有一片树林，名叫桃林，这片桃林方圆三百里，林中有许多马"
+   }
+  ],
+  "description": "夸父山北的一片林，方圆三百里，林中多马。",
+  "imagery": "桃林既有花事之美，又有骏马奔腾的辽阔。适合归隐之地、江湖据点。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "后世亦为地名典故，此处只取原文。"
+ },
+ {
+  "no": 93,
+  "name": "莽浮之林",
+  "pinyin": "mǎng fú zhī lín",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.198",
+    "volume": "中山经",
+    "section": "中次十二经",
+    "quote": "其东有林焉，名曰莽浮之林，多美木鸟兽",
+    "translation": "山的东面有一片树林，叫做莽浮林，林中有许多美丽的树木以及鸟兽"
+   }
+  ],
+  "description": "风伯山东的一片林，林中多美木与鸟兽。",
+  "imagery": "莽浮二字苍茫漂浮，像雾中无边的林海。适合秘境、迷雾森林。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "译文作莽浮林。"
+ },
+ {
+  "no": 94,
+  "name": "天井",
+  "pinyin": "tiān jǐng",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "5.148",
+    "volume": "中山经",
+    "section": "中次十一经",
+    "quote": "有井焉，名曰天井，夏有水，冬竭",
+    "translation": "山中有一口低洼的水泉，叫作天井，夏天有水，冬天枯竭"
+   }
+  ],
+  "description": "视山上的一口井，夏有水而冬竭。",
+  "imagery": "天井一词抬头见天，又随季节盈枯，带着时间的节律感。适合庭院、阁楼或隐喻轮回的设定。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 95,
+  "name": "深泽",
+  "pinyin": "shēn zé",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "4.38",
+    "volume": "东山经",
+    "section": "东次三经",
+    "quote": "有水焉，广员四十里皆涌，其名曰深泽",
+    "translation": "山中有一个水泽，方圆达四十里，泽中之水向上喷涌而成，这个水泽名叫深泽"
+   }
+  ],
+  "description": "跂踵之山中的水泽，方圆四十里，水皆向上涌出，泽中多蠵龟。",
+  "imagery": "深泽静而水涌，表面平静，内里翻涌。适合沉稳内敛却暗藏情绪的人物。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 96,
+  "name": "大乐之野",
+  "pinyin": "dà lè zhī yě",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "7.4",
+    "volume": "海外西经",
+    "section": null,
+    "quote": "大乐之野，夏后启于此儛《九代》",
+    "translation": "大乐之野，夏朝国君启曾在此举行《九代》歌舞"
+   }
+  ],
+  "description": "夏后启在此歌舞《九代》的原野，位于大运山北。",
+  "imagery": "乐舞之地，欢乐辽阔，适合宴游、乐坊、歌舞世界的地名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "一说又名大遗之野。"
+ },
+ {
+  "no": 97,
+  "name": "都广之野",
+  "pinyin": "dū guǎng zhī yě",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "18.8",
+    "volume": "海内经",
+    "section": null,
+    "quote": "有都广之野，后稷葬焉。",
+    "translation": "有一个都广野，后稷死后就埋葬于此。"
+   }
+  ],
+  "description": "西南黑水之间的原野，后稷葬于此，百谷自生，草木所聚。",
+  "imagery": "沃野丰饶，四季不衰，适合理想国、桃源般的地名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": ""
+ },
+ {
+  "no": 98,
+  "name": "少和之渊",
+  "pinyin": "shào hé zhī yuān",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "15.5",
+    "volume": "大荒南经",
+    "section": null,
+    "quote": "北旁名曰少和之渊，南旁名曰从渊，舜之所浴也。",
+    "translation": "北边的渊叫少和渊，南边的渊叫从渊，是帝舜洗澡沐浴的地方。"
+   }
+  ],
+  "description": "不庭山旁的深潭，北旁名少和之渊，舜曾在此沐浴。",
+  "imagery": "少与和相配，静谧深潭，适合清幽的地名或温和的人名“少和”。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "可简取“少和”。"
+ },
+ {
+  "no": 99,
+  "name": "朝阳之谷",
+  "pinyin": "zhāo yáng zhī gǔ",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "9.7",
+    "volume": "海外东经",
+    "section": null,
+    "quote": "朝阳之谷，神曰天吴，是为水伯。",
+    "translation": "朝阳谷居住着一位神，名叫天吴，是一位水神。"
+   }
+  ],
+  "description": "东方谷地，水神天吴所居，位于虹虹北、两水之间。",
+  "imagery": "朝阳初升之谷，明亮而有生机，适合少年或山谷之名。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "可简取“朝阳谷”。"
+ },
+ {
+  "no": 100,
+  "name": "天穆之野",
+  "pinyin": "tiān mù zhī yě",
+  "category": "地名与状态",
+  "type": "其他",
+  "origin": "added",
+  "verdict": "准确",
+  "derived_from": null,
+  "sources": [
+   {
+    "id": "16.46",
+    "volume": "大荒西经",
+    "section": null,
+    "quote": "此天穆之野，高二千仞，开焉得始歌《九招》。",
+    "translation": "在这高达二千仞的天穆野之上，启才得以开始歌唱乐曲《九招》。"
+   }
+  ],
+  "description": "高二千仞之野，夏后开（启）在此始歌《九招》。",
+  "imagery": "天穆之野，肃穆高远，有乐声回荡，适合祭坛或乐音之地。",
+  "article_text": null,
+  "corrections": [],
+  "notes": "原文写作“天穆之野”，译文作“天穆野”。"
+ }
+]
